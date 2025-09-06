@@ -1,0 +1,13 @@
+langchain
+langchain-ollama
+langchain-community 
+faiss-cpu
+pydantic
+langgraph
+fastapi[standard]
+sqlalchemy
+passlib[bcrypt]
+python-jose[cryptography]
+pymysql
+bcrypt==4.0.1
+langgraph-checkpoint-postgres
